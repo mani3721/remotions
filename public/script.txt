@@ -1,23 +1,51 @@
-Your brain is tricking you every single day. And the scary part? You don't even realize it.
-
-Imagine you're studying for an exam. You open your book, read one page, and suddenly feel the urge to check your phone.
-
-Why?
-
-Your brain loves easy rewards. Every notification, every scroll, every funny video gives it a little hit of dopamine.
-
-Meanwhile, studying feels difficult because the reward takes longer.
-
-Here's the crazy part.
-
-Your brain isn't trying to make you successful. It's trying to save energy and avoid discomfort.
-
-That's why watching 50 videos feels easier than reading 5 pages.
-
-But you can fight back.
-
-Put your phone away. Set a 10-minute timer. Start with just one small task.
-
-Don't wait for motivation. Build momentum.
-
-Remember, control your brain before it controls you.
+Apple says it has found at least 481 of its trade secrets inside OpenAI. OpenAI says Apple is the one playing dirty. Two years ago, these two companies were partners. Today, they are in federal court, and a judge has set a trial for July 19, 2027.
+One rule before we start. Everything you are about to hear is an allegation. No court has decided who is right.
+So this video will not hand you a verdict. It will keep a scoreboard. Four rounds: the evidence trail, the counter-story, the courtroom so far, and the race for the next device. Each round scores what each side holds today, with a date. No round gets a winner stamp. Think of it as who is holding which cards.
+Because the real question is bigger than one lawsuit. It is who owns whatever comes after the iPhone.
+Our story begins with a partnership announced in June 2024.
+On June 10, 2024, Apple announced a deal with OpenAI. Siri could now hand hard questions to ChatGPT, with the user's permission. Tim Cook was Apple's CEO. Sam Altman ran OpenAI.
+That scene is illustrative. It is not a record of any real meeting.
+For Apple, the deal was a shortcut. It could offer chatbot answers without building every piece itself. For OpenAI, it put its technology inside Apple's software. Both sides got something. Neither side was building the same product. Yet.
+Now watch a second thread. Tang Tan spent 24 years at Apple. He was a vice president of product design for the iPhone and Apple Watch. In December 2023, reports said he would leave in February 2024. He went on to co-found a hardware startup called io, with former Apple design chief Jony Ive.
+Then came May 21, 2025. OpenAI announced it was buying io in an all-stock deal valued at nearly 6.5 billion dollars. Ive's design firm would lead creative work across OpenAI's products.
+By mid-2026, reports said Apple was weighing other AI partners too. The friendship was fading.
+Notice what changed. OpenAI was no longer just software on someone else's phone. It was buying a team led by a famous phone designer.
+On July 10, 2026, Apple sued in California federal court. It named OpenAI, io Products, Tan, and a former engineer named Chang Liu. The judge is Edward Davila.
+Apple's filing says more than 400 former Apple employees now work at OpenAI. Apple says some of them carried secrets with them.
+How does a partnership become a lawsuit? Apple says it started with a laptop.
+Round one: the evidence trail.
+In a proposed amended complaint filed November 30, Apple makes a specific claim. It says that in late January 2024, less than two weeks before his last day, Tan used a built-in Mac tool called Migration Assistant. The tool, Apple says, cloned his work MacBook onto a personal MacBook Air. That included tens of thousands of confidential files and his entire work email.
+Apple says the files included mockups of possible future products, component costs, and records of employee pay and ratings. It says Tan searched that laptop for Apple Watch costs in October 2024. And it says he moved some files to an external drive in May 2025.
+Tan denies soliciting or using Apple's confidential material. Apple also accuses him of a false statement under oath. Those are Apple's words, not a court's.
+Apple also says OpenAI used job interviews to pull out information. It claims candidates were told to bring prototypes and design samples. The defendants say candidates could use materials from publicly shipped products, and that Tan told them not to share unreleased details.
+Then there is Liu. He spent eight years at Apple and joined OpenAI in January 2026. Apple says he used an Apple iMac he had kept, plus a security weakness, to download confidential files. Apple cites 37 documents tied to him. Liu says he accessed only certain documents when Apple colleagues asked for help.
+Now the numbers. Apple's first list, in August, named 104 alleged trade secrets. The November proposal said at least 481. Apple calls that the tip of the iceberg. The judge allowed the amendment, and the complaint now names five defendants.
+The courtroom has already moved. On October 14, Judge Davila said he was highly likely to grant Apple an injunction. OpenAI then agreed to stop using what Apple says was stolen, and to preserve devices from 14 employees. The judge approved that deal on October 16. It contained no finding that anything was stolen. But Apple points to it.
+So Apple holds the paper trail. What does OpenAI hold?
+Round two: the counter-story.
+On October 14, hours before that hearing, OpenAI filed something unexpected. It said a former employee had left Apple for OpenAI, stayed about six months, then returned to Apple. OpenAI alleges that a person sent over a hundred highly confidential files about an unreleased device to personal accounts, and showed product plans to senior Apple executives. Apple says it found no evidence of that.
+Then, on November 27, OpenAI struck back. It filed an 81-page answer with twelve counterclaims. Four came from OpenAI and io, five from Liu, and three from Tan.
+OpenAI accuses Apple of stealing its trade secrets. It also accuses Apple of coercing and threatening factories that build for both companies.
+According to one report, the filing says Apple asked factories to list staff working on OpenAI projects, and pushed one to drop that work.
+Again, that is an illustration of OpenAI's allegation. Apple has not been found to have done this.
+If you're enjoying this rivalry breakdown, subscribe to CEO Rivals so you never miss the next one.
+Here's the twist. The defendants say Apple's own habits created the mess. They claim Apple encouraged staff to keep work files in personal iCloud accounts and to use personal iMessage. That, they say, made files sync across work and personal devices.
+They also challenge Apple's employee agreements as unfair, arguing they trap people who want to leave. Apple calls the counterclaims a transparent attempt to distract from its case.
+Which side is right? A court hasn't said. But there is one name nobody is suing.
+The missing name is Jony Ive.
+Ive was Apple's design chief until 2019. Today he and his firm lead design at OpenAI. Yet Apple's complaint, roughly 40 pages, refers only to unnamed former Apple leaders. Tan, who co-founded io with Ive, is named. Ive is not.
+Bloomberg's Mark Gurman wrote in July that the omission was likely deliberate. He pointed partly to Ive's friendship with Laurene Powell Jobs, an investor in io and a supporter of Ive's firm.
+That is Gurman's reading. It is not a legal finding. And Apple has not explained its choice in a way we found.
+One more detail. Tan once reported to John Ternus, according to a 2023 report. Ternus became Apple's CEO on September 1, 2026, after Tim Cook moved to executive chairman. So the executive Tan reported to now runs the company suing him. Neither Apple nor the defendants has said that matters.
+Time to score the board. All data is as of December 8, 2026. Remember, a score here means who holds which cards, not who is right.
+Round one, the evidence trail. Apple holds forensic claims, with dates and device details. The defendants deny taking or using secrets. Untested.
+Round two, the counter-story. OpenAI holds the supplier claims, the returning employee, and the iCloud argument. Apple says it found no evidence. Untested, and even.
+Round three, the courtroom so far. Apple has the judge's signal, the October agreement, and permission to amend. OpenAI withdrew its motion to dismiss and filed counterclaims. Advantage Apple on process, with no findings on the facts.
+Now the road ahead. The defendants have thirty days to answer the amended complaint. A June 10, 2027 hearing will tackle expert and dispositive motions. A final pretrial conference follows June 24. Trial begins July 19, 2027, at 9 a.m.
+Lead lawyers must also meet June 1 to discuss settlement and narrow the issues. So a deal before trial is possible.
+Round four is the race for the next device.
+Why does any of this matter? Because the iPhone has been the front door to the digital world for nearly two decades. An AI company building its own device is a door Apple does not control.
+As far as we have found, OpenAI has not launched a consumer device. Bloomberg has reported a smart speaker may come first. Apple says OpenAI used its secrets to speed that push. OpenAI says Apple is using its leverage to slow it down.
+Scoring round four: open. No product has shipped, no secrets have been proven, and both sides keep their claims. So who really won? Nobody, yet. Apple holds the trail of files. OpenAI holds the story of a trap. The judge holds the calendar.
+Remember the pieces: a cloned laptop, a returning employee, pressured factories, and a name left out.
+Apple says 481 secrets. OpenAI says a trap. A court has decided neither, and until July 2027, the next device belongs to no one.

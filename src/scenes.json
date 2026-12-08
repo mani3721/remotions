@@ -1,0 +1,507 @@
+[
+  {
+    "beat": "hook",
+    "start": 0,
+    "end": 2780,
+    "text": "Your brain is tricking you every single day,",
+    "template": "BigText",
+    "background": "NightCity",
+    "mood": "dark",
+    "pose": "point",
+    "camera": "shake",
+    "emphasisWords": [
+      "brain",
+      "tricking"
+    ],
+    "sfx": [
+      {
+        "name": "impact",
+        "at": 100
+      }
+    ],
+    "props": {
+      "headline": "Your brain is tricking you"
+    }
+  },
+  {
+    "beat": "hook",
+    "start": 2980,
+    "end": 5800,
+    "text": "and the scary part? You don't even realize it.",
+    "template": "TalkScene",
+    "background": "NightCity",
+    "mood": "dark",
+    "pose": "shrug",
+    "camera": "pushIn",
+    "emphasisWords": [
+      "scary",
+      "realize"
+    ],
+    "sfx": [
+      {
+        "name": "pop",
+        "at": 3480
+      }
+    ],
+    "props": {
+      "headline": "...and you don't notice"
+    }
+  },
+  {
+    "beat": "study",
+    "start": 6300,
+    "end": 9200,
+    "text": "Imagine you're studying for an exam. You open your book,",
+    "template": "TalkScene",
+    "background": "Office",
+    "mood": "warm",
+    "pose": "sit",
+    "camera": "pullOut",
+    "emphasisWords": [
+      "exam"
+    ],
+    "sfx": [
+      {
+        "name": "whoosh",
+        "at": 6300
+      }
+    ],
+    "props": {}
+  },
+  {
+    "beat": "study",
+    "start": 9560,
+    "end": 12760,
+    "text": "read one page, and suddenly feel the urge to check your phone.",
+    "template": "TalkScene",
+    "background": "Office",
+    "mood": "warm",
+    "pose": "idle",
+    "camera": "rackFocus",
+    "emphasisWords": [
+      "phone"
+    ],
+    "sfx": [],
+    "props": {
+      "headline": "*checks phone*"
+    }
+  },
+  {
+    "beat": "rewards",
+    "start": 13340,
+    "end": 16260,
+    "text": "Why? Your brain loves easy rewards.",
+    "template": "BigText",
+    "background": "Gradient",
+    "mood": "normal",
+    "pose": "shrug",
+    "camera": "punchIn",
+    "emphasisWords": [
+      "why",
+      "rewards"
+    ],
+    "sfx": [
+      {
+        "name": "whoosh",
+        "at": 13340
+      }
+    ],
+    "props": {
+      "headline": "Why? Easy rewards"
+    }
+  },
+  {
+    "beat": "rewards",
+    "start": 16920,
+    "end": 20320,
+    "text": "Every notification, every scroll, every funny video",
+    "template": "ListScene",
+    "background": "Gradient",
+    "mood": "normal",
+    "pose": "point",
+    "camera": "pan",
+    "emphasisWords": [
+      "notification"
+    ],
+    "sfx": [
+      {
+        "name": "pop",
+        "at": 17120
+      },
+      {
+        "name": "click",
+        "at": 19540
+      }
+    ],
+    "props": {
+      "title": "EASY HITS",
+      "items": [
+        {
+          "text": "Notifications",
+          "at": 17120
+        },
+        {
+          "text": "Endless scroll",
+          "at": 18420
+        },
+        {
+          "text": "Funny videos",
+          "at": 19540
+        }
+      ]
+    }
+  },
+  {
+    "beat": "rewards",
+    "start": 20320,
+    "end": 21900,
+    "text": "gives it a little hit of dopamine.",
+    "template": "BigText",
+    "background": "Gradient",
+    "mood": "warm",
+    "pose": "celebrate",
+    "camera": "punchIn",
+    "emphasisWords": [
+      "dopamine"
+    ],
+    "sfx": [],
+    "props": {
+      "headline": "+1 dopamine"
+    }
+  },
+  {
+    "beat": "contrast",
+    "start": 22560,
+    "end": 24560,
+    "text": "Meanwhile, studying feels difficult",
+    "template": "TalkScene",
+    "background": "Office",
+    "mood": "dark",
+    "pose": "sit",
+    "camera": "tilt",
+    "emphasisWords": [
+      "difficult"
+    ],
+    "sfx": [
+      {
+        "name": "whoosh",
+        "at": 22560
+      }
+    ],
+    "props": {
+      "headline": "Studying = hard"
+    }
+  },
+  {
+    "beat": "contrast",
+    "start": 24560,
+    "end": 26120,
+    "text": "because the reward takes longer.",
+    "template": "Compare",
+    "background": "Office",
+    "mood": "dark",
+    "pose": "shrug",
+    "camera": "pullOut",
+    "emphasisWords": [
+      "longer"
+    ],
+    "sfx": [],
+    "props": {
+      "left": {
+        "title": "PHONE",
+        "subtitle": "instant reward",
+        "at": 24560
+      },
+      "right": {
+        "title": "STUDY",
+        "subtitle": "reward takes longer",
+        "at": 25460
+      }
+    }
+  },
+  {
+    "beat": "truth",
+    "start": 26760,
+    "end": 28780,
+    "text": "Here's the crazy part. Your brain",
+    "template": "BigText",
+    "background": "NightCity",
+    "mood": "dark",
+    "pose": "point",
+    "camera": "shake",
+    "emphasisWords": [
+      "crazy"
+    ],
+    "sfx": [
+      {
+        "name": "impact",
+        "at": 26860
+      }
+    ],
+    "props": {
+      "headline": "Here's the crazy part"
+    }
+  },
+  {
+    "beat": "truth",
+    "start": 28780,
+    "end": 30420,
+    "text": "isn't trying to make you successful.",
+    "template": "TalkScene",
+    "background": "NightCity",
+    "mood": "dark",
+    "pose": "talk",
+    "camera": "pan",
+    "emphasisWords": [
+      "successful"
+    ],
+    "sfx": [
+      {
+        "name": "pop",
+        "at": 29960
+      }
+    ],
+    "props": {
+      "headline": "It's NOT trying to make you successful"
+    }
+  },
+  {
+    "beat": "truth",
+    "start": 30980,
+    "end": 33280,
+    "text": "It's trying to save energy and avoid discomfort.",
+    "template": "ListScene",
+    "background": "NightCity",
+    "mood": "dark",
+    "pose": "point",
+    "camera": "tilt",
+    "emphasisWords": [
+      "energy",
+      "discomfort"
+    ],
+    "sfx": [],
+    "props": {
+      "title": "YOUR BRAIN WANTS TO",
+      "items": [
+        {
+          "text": "Save energy",
+          "at": 31520
+        },
+        {
+          "text": "Avoid discomfort",
+          "at": 32460
+        }
+      ]
+    }
+  },
+  {
+    "beat": "numbers",
+    "start": 33800,
+    "end": 35820,
+    "text": "That's why watching 50 videos feels",
+    "template": "BigNumber",
+    "background": "Gradient",
+    "mood": "warm",
+    "pose": "celebrate",
+    "camera": "punchIn",
+    "emphasisWords": [
+      "50"
+    ],
+    "sfx": [
+      {
+        "name": "riser",
+        "at": 33100
+      },
+      {
+        "name": "ding",
+        "at": 34600
+      }
+    ],
+    "props": {
+      "value": 50,
+      "label": "VIDEOS",
+      "sub": "feels easy",
+      "at": 34600,
+      "subAt": 35520
+    }
+  },
+  {
+    "beat": "numbers",
+    "start": 35820,
+    "end": 37560,
+    "text": "easier than reading five pages.",
+    "template": "Compare",
+    "background": "Gradient",
+    "mood": "warm",
+    "pose": "shrug",
+    "camera": "whipPan",
+    "emphasisWords": [
+      "five"
+    ],
+    "sfx": [],
+    "props": {
+      "left": {
+        "title": "50 VIDEOS",
+        "subtitle": "easy",
+        "at": 35820
+      },
+      "right": {
+        "title": "5 PAGES",
+        "subtitle": "hard",
+        "at": 36760
+      }
+    }
+  },
+  {
+    "beat": "fightback",
+    "start": 38160,
+    "end": 39480,
+    "text": "But you can fight back.",
+    "template": "BigText",
+    "background": "Street",
+    "mood": "warm",
+    "pose": "celebrate",
+    "camera": "punchIn",
+    "emphasisWords": [
+      "fight"
+    ],
+    "sfx": [
+      {
+        "name": "whoosh",
+        "at": 38160
+      }
+    ],
+    "props": {
+      "headline": "But you can fight back"
+    }
+  },
+  {
+    "beat": "fightback",
+    "start": 40160,
+    "end": 42560,
+    "text": "Put your phone away. Set a 10-minute timer.",
+    "template": "ListScene",
+    "background": "Street",
+    "mood": "warm",
+    "pose": "point",
+    "camera": "pan",
+    "emphasisWords": [
+      "phone",
+      "timer"
+    ],
+    "sfx": [
+      {
+        "name": "pop",
+        "at": 40380
+      }
+    ],
+    "props": {
+      "title": "THE PLAN",
+      "items": [
+        {
+          "text": "Phone away",
+          "at": 40160
+        },
+        {
+          "text": "10-minute timer",
+          "at": 41380
+        }
+      ]
+    }
+  },
+  {
+    "beat": "fightback",
+    "start": 42960,
+    "end": 44760,
+    "text": "Start with just one small task.",
+    "template": "ListScene",
+    "background": "Street",
+    "mood": "normal",
+    "pose": "walk",
+    "camera": "rackFocus",
+    "emphasisWords": [
+      "one",
+      "small"
+    ],
+    "sfx": [
+      {
+        "name": "pop",
+        "at": 43580
+      }
+    ],
+    "props": {
+      "title": "THE PLAN",
+      "items": [
+        {
+          "text": "Phone away",
+          "at": 42960
+        },
+        {
+          "text": "10-minute timer",
+          "at": 42960
+        },
+        {
+          "text": "One small task",
+          "at": 43580
+        }
+      ]
+    }
+  },
+  {
+    "beat": "fightback",
+    "start": 45340,
+    "end": 47800,
+    "text": "Don't wait for motivation. Build momentum.",
+    "template": "Compare",
+    "background": "Street",
+    "mood": "warm",
+    "pose": "talk",
+    "camera": "pullOut",
+    "emphasisWords": [
+      "motivation",
+      "momentum"
+    ],
+    "sfx": [
+      {
+        "name": "pop",
+        "at": 45920
+      }
+    ],
+    "props": {
+      "left": {
+        "title": "MOTIVATION",
+        "subtitle": "don't wait",
+        "at": 45920
+      },
+      "right": {
+        "title": "MOMENTUM",
+        "subtitle": "build it",
+        "at": 47260
+      }
+    }
+  },
+  {
+    "beat": "outro",
+    "start": 48420,
+    "end": 51500,
+    "text": "Remember, control your brain before it controls you.",
+    "template": "BigText",
+    "background": "Office",
+    "mood": "warm",
+    "pose": "point",
+    "camera": "pushIn",
+    "emphasisWords": [
+      "control",
+      "controls"
+    ],
+    "sfx": [
+      {
+        "name": "whoosh",
+        "at": 48420
+      }
+    ],
+    "props": {
+      "headline": "Control your brain before it controls you"
+    }
+  }
+]

@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "fps": 30,
+    "durationInFrames": 900,
+    "crossfadeFrames": 10,
+    "note": "Scenes overlap by 10 frames; later scenes fade in on top (zIndex = index)."
+  },
+  "texts": {
+    "terminalTitle": "vault-07 // secure session",
+    "subject": "MARCUS VANE",
+    "status": "UNDER REVIEW",
+    "date": "14 MAR 2024",
+    "articleHeadline": "The Ledger That Never Balanced",
+    "metric": "90+ FILES",
+    "metricLabel": "EVIDENCE LOGGED",
+    "kineticText": "Nobody saw it coming",
+    "outroText": "Part two soon"
+  },
+  "scenes": [
+    {
+      "id": "terminal",
+      "module": "TerminalScreenPush",
+      "start": 0,
+      "duration": 158
+    },
+    {
+      "id": "dossier",
+      "module": "VectorDossierCallout",
+      "start": 148,
+      "duration": 158
+    },
+    {
+      "id": "document",
+      "module": "DocumentHighlight3D",
+      "start": 296,
+      "duration": 158
+    },
+    {
+      "id": "grid",
+      "module": "DataGridReveal",
+      "start": 444,
+      "duration": 158
+    },
+    {
+      "id": "kinetic",
+      "module": "KineticImpactCard",
+      "start": 592,
+      "duration": 158
+    },
+    {
+      "id": "outro",
+      "module": "RetroCRTOutro",
+      "start": 740,
+      "duration": 160
+    }
+  ],
+  "captions": [
+    {
+      "word": "It",
+      "start": 6,
+      "end": 16,
+      "scene": 0
+    },
+    {
+      "word": "started",
+      "start": 16,
+      "end": 27,
+      "scene": 0
+    },
+    {
+      "word": "with",
+      "start": 27,
+      "end": 37,
+      "scene": 0
+    },
+    {
+      "word": "one",
+      "start": 37,
+      "end": 48,
+      "scene": 0
+    },
+    {
+      "word": "quiet",
+      "start": 48,
+      "end": 58,
+      "scene": 0
+    },
+    {
+      "word": "line",
+      "start": 58,
+      "end": 69,
+      "scene": 0
+    },
+    {
+      "word": "of",
+      "start": 69,
+      "end": 79,
+      "scene": 0
+    },
+    {
+      "word": "code",
+      "start": 79,
+      "end": 90,
+      "scene": 0
+    },
+    {
+      "word": "running",
+      "start": 90,
+      "end": 100,
+      "scene": 0
+    },
+    {
+      "word": "inside",
+      "start": 100,
+      "end": 111,
+      "scene": 0
+    },
+    {
+      "word": "a",
+      "start": 111,
+      "end": 121,
+      "scene": 0
+    },
+    {
+      "word": "locked",
+      "start": 121,
+      "end": 132,
+      "scene": 0
+    },
+    {
+      "word": "system",
+      "start": 132,
+      "end": 142,
+      "scene": 0
+    },
+    {
+      "word": "Buried",
+      "start": 162,
+      "end": 173,
+      "scene": 1
+    },
+    {
+      "word": "in",
+      "start": 173,
+      "end": 183,
+      "scene": 1
+    },
+    {
+      "word": "the",
+      "start": 183,
+      "end": 194,
+      "scene": 1
+    },
+    {
+      "word": "crowd",
+      "start": 194,
+      "end": 205,
+      "scene": 1
+    },
+    {
+      "word": "was",
+      "start": 205,
+      "end": 215,
+      "scene": 1
+    },
+    {
+      "word": "one",
+      "start": 215,
+      "end": 226,
+      "scene": 1
+    },
+    {
+      "word": "name",
+      "start": 226,
+      "end": 237,
+      "scene": 1
+    },
+    {
+      "word": "nobody",
+      "start": 237,
+      "end": 247,
+      "scene": 1
+    },
+    {
+      "word": "had",
+      "start": 247,
+      "end": 258,
+      "scene": 1
+    },
+    {
+      "word": "flagged",
+      "start": 258,
+      "end": 269,
+      "scene": 1
+    },
+    {
+      "word": "until",
+      "start": 269,
+      "end": 279,
+      "scene": 1
+    },
+    {
+      "word": "now",
+      "start": 279,
+      "end": 290,
+      "scene": 1
+    },
+    {
+      "word": "The",
+      "start": 310,
+      "end": 320,
+      "scene": 2
+    },
+    {
+      "word": "report",
+      "start": 320,
+      "end": 330,
+      "scene": 2
+    },
+    {
+      "word": "was",
+      "start": 330,
+      "end": 340,
+      "scene": 2
+    },
+    {
+      "word": "public",
+      "start": 340,
+      "end": 349,
+      "scene": 2
+    },
+    {
+      "word": "all",
+      "start": 349,
+      "end": 359,
+      "scene": 2
+    },
+    {
+      "word": "along,",
+      "start": 359,
+      "end": 369,
+      "scene": 2
+    },
+    {
+      "word": "hidden",
+      "start": 369,
+      "end": 379,
+      "scene": 2
+    },
+    {
+      "word": "in",
+      "start": 379,
+      "end": 389,
+      "scene": 2
+    },
+    {
+      "word": "plain",
+      "start": 389,
+      "end": 399,
+      "scene": 2
+    },
+    {
+      "word": "sight,",
+      "start": 399,
+      "end": 408,
+      "scene": 2
+    },
+    {
+      "word": "line",
+      "start": 408,
+      "end": 418,
+      "scene": 2
+    },
+    {
+      "word": "by",
+      "start": 418,
+      "end": 428,
+      "scene": 2
+    },
+    {
+      "word": "line",
+      "start": 428,
+      "end": 438,
+      "scene": 2
+    },
+    {
+      "word": "Investigators",
+      "start": 458,
+      "end": 468,
+      "scene": 3
+    },
+    {
+      "word": "pulled",
+      "start": 468,
+      "end": 478,
+      "scene": 3
+    },
+    {
+      "word": "every",
+      "start": 478,
+      "end": 488,
+      "scene": 3
+    },
+    {
+      "word": "record",
+      "start": 488,
+      "end": 497,
+      "scene": 3
+    },
+    {
+      "word": "and",
+      "start": 497,
+      "end": 507,
+      "scene": 3
+    },
+    {
+      "word": "the",
+      "start": 507,
+      "end": 517,
+      "scene": 3
+    },
+    {
+      "word": "evidence",
+      "start": 517,
+      "end": 527,
+      "scene": 3
+    },
+    {
+      "word": "wall",
+      "start": 527,
+      "end": 537,
+      "scene": 3
+    },
+    {
+      "word": "kept",
+      "start": 537,
+      "end": 547,
+      "scene": 3
+    },
+    {
+      "word": "growing",
+      "start": 547,
+      "end": 556,
+      "scene": 3
+    },
+    {
+      "word": "past",
+      "start": 556,
+      "end": 566,
+      "scene": 3
+    },
+    {
+      "word": "ninety",
+      "start": 566,
+      "end": 576,
+      "scene": 3
+    },
+    {
+      "word": "files",
+      "start": 576,
+      "end": 586,
+      "scene": 3
+    },
+    {
+      "word": "Nobody",
+      "start": 606,
+      "end": 620,
+      "scene": 4
+    },
+    {
+      "word": "saw",
+      "start": 620,
+      "end": 634,
+      "scene": 4
+    },
+    {
+      "word": "it",
+      "start": 634,
+      "end": 649,
+      "scene": 4
+    },
+    {
+      "word": "coming",
+      "start": 649,
+      "end": 663,
+      "scene": 4
+    },
+    {
+      "word": "and",
+      "start": 663,
+      "end": 677,
+      "scene": 4
+    },
+    {
+      "word": "then",
+      "start": 677,
+      "end": 691,
+      "scene": 4
+    },
+    {
+      "word": "everything",
+      "start": 691,
+      "end": 706,
+      "scene": 4
+    },
+    {
+      "word": "changed",
+      "start": 706,
+      "end": 720,
+      "scene": 4
+    },
+    {
+      "word": "overnight",
+      "start": 720,
+      "end": 734,
+      "scene": 4
+    },
+    {
+      "word": "Stay",
+      "start": 754,
+      "end": 769,
+      "scene": 5
+    },
+    {
+      "word": "tuned,",
+      "start": 769,
+      "end": 784,
+      "scene": 5
+    },
+    {
+      "word": "the",
+      "start": 784,
+      "end": 799,
+      "scene": 5
+    },
+    {
+      "word": "full",
+      "start": 799,
+      "end": 814,
+      "scene": 5
+    },
+    {
+      "word": "story",
+      "start": 814,
+      "end": 830,
+      "scene": 5
+    },
+    {
+      "word": "continues",
+      "start": 830,
+      "end": 845,
+      "scene": 5
+    },
+    {
+      "word": "in",
+      "start": 845,
+      "end": 860,
+      "scene": 5
+    },
+    {
+      "word": "part",
+      "start": 860,
+      "end": 875,
+      "scene": 5
+    },
+    {
+      "word": "two",
+      "start": 875,
+      "end": 890,
+      "scene": 5
+    }
+  ]
+}

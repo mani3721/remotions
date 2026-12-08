@@ -1,0 +1,95 @@
+# Remotion Guide: Non-Irritating Effects & Transitions (Fixing the Black Gap Issue)
+
+## 1. Why "Black Empty Page" Happens During Fades & Slides
+When two scenes are placed back-to-back without overlapping frames, or when an outgoing scene slides off-screen (`translateX(-100%)`) before the incoming scene enters, Remotion renders the empty black composition background underneath.
+
+### The 3 Rules to Eliminate Black Gaps Forever
+1. **Overlap Scenes (`TransitionSeries` or Overlapping `<Sequence>`):** Incoming and outgoing scenes MUST overlap on the timeline for the exact transition duration (e.g., `12–15 frames`).
+2. **Never Slide the Outgoing Scene Off-Screen Alone:** Keep the outgoing scene stationary (or drifting slightly at `15%` speed with subtle darkening) while the incoming scene glides cleanly over it (`zIndex` higher), OR move both at identical `100%` locked speed with zero gap.
+3. **Always Set a Warm Paper Base Layer:** Place a persistent base background (`#f5f0e6` warm cardstock) at `zIndex: 0` underneath all sequences so even a 1-frame transparency dip never flashes harsh `#000000` black.
+
+---
+
+## 2. How to Fix Slides & Fades (Copy-Paste Pattern)
+
+Instead of fading both scenes simultaneously (which dips to 50% opacity and reveals the black background behind them), **keep the outgoing scene at `opacity: 1` and fade ONLY the incoming scene on top (`opacity: 0 -> 1`)**:
+
+```tsx
+import React from 'react';
+import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from 'remotion';
+
+interface OverlapTransitionProps {
+  children: React.ReactNode;
+  transitionFrames?: number; // Keep between 10 and 15 frames (0.33s - 0.5s)
+  type?: 'crossfade' | 'soft_push' | 'chapter_fade';
+}
+
+export const SmoothSceneWrapper: React.FC<OverlapTransitionProps> = ({
+  children,
+  transitionFrames = 12,
+  type = 'crossfade',
+}) => {
+  const frame = useCurrentFrame();
+
+  // Weighted cubic curve: fast enough to feel crisp, smooth enough to never irritate
+  const progress = interpolate(frame, [0, transitionFrames], [0, 1], {
+    easing: Easing.out(Easing.cubic),
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+
+  if (type === 'soft_push') {
+    // Subtle 4% micro-slide + opacity fade (NEVER 100% full-screen whip slide)
+    const translateX = interpolate(progress, [0, 1], [40, 0]);
+    return (
+      <AbsoluteFill
+        style={{
+          opacity: progress,
+          transform: `translate3d(${translateX}px, 0, 0)`,
+        }}
+      >
+        {children}
+      </AbsoluteFill>
+    );
+  }
+
+  // Default 'crossfade': Incoming scene fades smoothly over the outgoing scene (zero black dip)
+  return (
+    <AbsoluteFill style={{ opacity: progress }}>
+      {children}
+    </AbsoluteFill>
+  );
+};
+```
+
+### Timeline Overlap Formula (`Sequence` Placement)
+If Scene 1 is `120 frames` and `transitionFrames = 12`:
+- **Scene 1:** `from={0}` `durationInFrames={120}` (`zIndex: 1`, `opacity: 1`)
+- **Scene 2:** `from={108}` (`120 - 12`) `durationInFrames={120}` (`zIndex: 2`, wrapped in `<SmoothSceneWrapper>`)
+
+---
+
+## 3. Non-Irritating Effects & Motion Standards (High Viewer Retention)
+
+### What Causes Viewer Irritation (BANNED)
+- **Full-Width Slides (`1920px` travel):** Moves too fast across the eye in 0.4s and exposes empty edges if timing is off by 1 frame.
+- **Simultaneous Cross-Opacity (`Scene A: 1 -> 0` + `Scene B: 0 -> 1`):** Causes a muddy mid-frame transparency dip showing the background canvas.
+- **Rubber Bounce (`damping: 8`):** Makes elements wobble cartoonishly and distracts from finance storytelling.
+- **Camera Shake / Zoom Snaps:** Fatigues viewers within 60 seconds.
+
+### What Looks Premium & Smooth (MANDATORY)
+- **Micro-Slide + Fade (`soft_push`):** Travel only `30px–50px` (`2%–3%` of screen width) paired with a `12-frame` opacity fade (`Easing.out(Easing.cubic)`).
+- **Continuous Subtle Camera Drift (`3%–5%`):** Every scene slowly pushes in (`scale: 1.0 -> 1.045`) or drifts horizontally (`25px`) across the entire clip so cuts feel motivated and seamless.
+- **High-Damping Element Pop-Ins:** Use `spring({ fps, frame, config: { damping: 26, stiffness: 120, mass: 1 } })` so charts, stamps, and counters settle cleanly with **zero overshoot**.
+- **Chapter Breaks (`ChapterCard`):** Use a clean matte `#0b0b0b` card with centered handwritten title text fading in/out over `15 frames` between major acts to reset viewer attention peacefully.
+
+---
+
+## 4. Direct Fix Prompt for Claude Code
+Paste this into Claude Code to apply all fixes in this guide automatically:
+
+> "Read `REMOTION_SMOOTH_TRANSITIONS_FIX.md` and refactor our scene transitions in `src/`:
+> 1. Add a persistent warm paper base background (`#f5f0e6`) at `zIndex: 0` so black empty frames can never appear.
+> 2. Overlap consecutive scenes by `12 frames` (`from = prevEnd - 12`) with incrementing `zIndex` so the incoming scene transitions cleanly over the outgoing scene without sliding the outgoing scene off into empty space.
+> 3. Replace full-screen slides and muddy double-fades with our `SmoothSceneWrapper` (`crossfade` and subtle `40px` `soft_push` using `Easing.out(Easing.cubic)`).
+> 4. Ensure all element springs use `damping: 26, stiffness: 120` with zero bounce or screen shake, then run `npx tsc --noEmit`."
